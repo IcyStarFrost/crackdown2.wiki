@@ -12,6 +12,8 @@ Called on both realms when a player presses a key on their keyboard.
 
 This hook exists to work around prediction in singleplayer so the code can work seamlessly in both multiplayer and singleplayer contexts.
 
+Note to self, panels that are listening for player input will prevent this hook from running
+
 **Variables**
 
 player: ply -> The player who pressed a key on their keyboard
