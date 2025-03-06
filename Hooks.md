@@ -13,6 +13,7 @@ This hook exists to work around prediction in singleplayer so the code can work 
 
 ### Variables
 player: ply -> The player who pressed a key on their keyboard
+
 number: button -> The button code representing the key
 
 
@@ -26,6 +27,7 @@ Called when a player collects an Agility Orb
 
 ### Variables
 entity: agilityorb -> The Agility Orb entity the player collected
+
 player: ply -> The player who collected the orb
 
 
@@ -64,6 +66,7 @@ Called when a Crackdown 2 NPC is killed
 
 ### Variables
 nextbot: npc -> The NPC that was killed
+
 damageinfo: info -> The Damage Info object containing the attacker, inflictor, et cetera
 
 
@@ -76,6 +79,7 @@ Called when a player collects a Hidden Orb
 
 ### Variables
 entity: hiddenorb -> The Hidden Orb entity the player collected
+
 player: ply -> The player who collected the orb
 
 
@@ -87,6 +91,7 @@ Called when a player collects an Online Orb
 
 ### Variables
 entity: onlineorb -> The Online Orb entity the player collected
+
 player: ply -> The player who collected the orb
 
 
@@ -110,7 +115,9 @@ Called when a player swaps to their primary or secondary weapon
 
 ### Variables
 player: ply -> The player who switched their weapon
+
 entity: oldwep -> The weapon the player is switching from
+
 entity: newwep -> The new weapon the player is switching to
 
 
@@ -124,5 +131,6 @@ Called when a player's skill increases in level
 
 ### Variables
 player: ply -> The player who leveled up
+
 string: skillname -> The name of the skill that leveled up
 
